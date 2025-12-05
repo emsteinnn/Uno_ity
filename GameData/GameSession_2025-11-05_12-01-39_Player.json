@@ -1,0 +1,123 @@
+{
+    "sessionId": "8bcfbe81-f615-4991-b80b-297bc7d006f5",
+    "playerName": "Player",
+    "playerGrade": "Unknown",
+    "playerWon": false,
+    "winner": "AI",
+    "gameDuration": 36.120506286621097,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 10,
+    "aiFinalCardCount": 0,
+    "playerMaxCards": 10,
+    "aiMaxCards": 0,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 2,
+    "wildDrawFoursPlayed": 2,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 2,
+    "reversesPlayed": 0,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Green 1",
+            "aiHandSize": 7,
+            "cardPlayed": "Green 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 5",
+                "None Wild",
+                "Yellow Skip",
+                "Red 1",
+                "None WildDrawFour",
+                "Yellow 9",
+                "None WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Green 3",
+            "aiHandSize": 6,
+            "cardPlayed": "Yellow Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow Wild",
+                "Yellow Skip",
+                "Red 1",
+                "None WildDrawFour",
+                "Yellow 9",
+                "None WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Blue Wild",
+            "aiHandSize": 5,
+            "cardPlayed": "Yellow WildDrawFour",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow Skip",
+                "Red 1",
+                "Yellow WildDrawFour",
+                "Yellow 9",
+                "None WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Yellow WildDrawFour",
+            "aiHandSize": 4,
+            "cardPlayed": "Yellow Skip",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow Skip",
+                "Red 1",
+                "Yellow 9",
+                "None WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Yellow Skip",
+            "aiHandSize": 3,
+            "cardPlayed": "Yellow 9",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 1",
+                "Yellow 9",
+                "None WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Green 9",
+            "aiHandSize": 2,
+            "cardPlayed": "Red WildDrawFour",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 1",
+                "Red WildDrawFour"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Red WildDrawFour",
+            "aiHandSize": 1,
+            "cardPlayed": "Red 1",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 1"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 7,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

@@ -1,0 +1,139 @@
+{
+    "sessionId": "093a101f-3eac-47f9-a615-9ce9f63ab190",
+    "playerName": "Player",
+    "playerGrade": "Unknown",
+    "playerWon": true,
+    "winner": "Player",
+    "gameDuration": 119.9168472290039,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 6,
+    "playerMaxCards": 0,
+    "aiMaxCards": 6,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 1,
+    "wildDrawFoursPlayed": 2,
+    "drawTwosPlayed": 1,
+    "skipsPlayed": 2,
+    "reversesPlayed": 0,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Green 8",
+            "aiHandSize": 7,
+            "cardPlayed": "Blue WildDrawFour",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue WildDrawFour",
+                "Red 2",
+                "Blue 3",
+                "Red Skip",
+                "Blue 5",
+                "Green 3",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Blue WildDrawFour",
+            "aiHandSize": 6,
+            "cardPlayed": "Blue 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Blue 3",
+                "Red Skip",
+                "Blue 5",
+                "Green 3",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Blue 7",
+            "aiHandSize": 5,
+            "cardPlayed": "Blue 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Red Skip",
+                "Blue 5",
+                "Green 3",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Blue 1",
+            "aiHandSize": 4,
+            "cardPlayed": "Blue 6",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Red Skip",
+                "Green 3",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Yellow 6",
+            "aiHandSize": 7,
+            "cardPlayed": "Yellow 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Red Skip",
+                "Green 3",
+                "Yellow 8",
+                "Red 8",
+                "Red 1",
+                "Yellow 3"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Yellow 1",
+            "aiHandSize": 8,
+            "cardPlayed": "Red 1",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Red Skip",
+                "Green 3",
+                "Red 8",
+                "Red 1",
+                "Yellow 3",
+                "Green 9",
+                "Blue 2"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Red Wild",
+            "aiHandSize": 7,
+            "cardPlayed": "Red 2",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 2",
+                "Red Skip",
+                "Green 3",
+                "Red 8",
+                "Yellow 3",
+                "Green 9",
+                "Blue 2"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 7,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

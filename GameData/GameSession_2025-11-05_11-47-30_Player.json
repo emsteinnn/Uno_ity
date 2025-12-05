@@ -1,0 +1,252 @@
+{
+    "sessionId": "d8ac938e-db55-40c0-8ca9-d4828f95dff2",
+    "playerName": "Player",
+    "playerGrade": "Unknown",
+    "playerWon": true,
+    "winner": "Player",
+    "gameDuration": 119.9825439453125,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 4,
+    "aiFinalCardCount": 11,
+    "playerMaxCards": 4,
+    "aiMaxCards": 11,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 3,
+    "wildDrawFoursPlayed": 3,
+    "drawTwosPlayed": 3,
+    "skipsPlayed": 1,
+    "reversesPlayed": 2,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Yellow 3",
+            "aiHandSize": 7,
+            "cardPlayed": "Green Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 4",
+                "Green Wild",
+                "Yellow 9",
+                "Green DrawTwo",
+                "Green 3",
+                "None WildDrawFour",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Green 6",
+            "aiHandSize": 6,
+            "cardPlayed": "Green DrawTwo",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 4",
+                "Yellow 9",
+                "Green DrawTwo",
+                "Green 3",
+                "None WildDrawFour",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Green DrawTwo",
+            "aiHandSize": 5,
+            "cardPlayed": "Green 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 4",
+                "Yellow 9",
+                "Green 3",
+                "None WildDrawFour",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Red 3",
+            "aiHandSize": 4,
+            "cardPlayed": "Red 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 4",
+                "Yellow 9",
+                "None WildDrawFour",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Red 1",
+            "aiHandSize": 3,
+            "cardPlayed": "Green WildDrawFour",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 9",
+                "Green WildDrawFour",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Green WildDrawFour",
+            "aiHandSize": 2,
+            "cardPlayed": "Green Reverse",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 9",
+                "Green Reverse"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Green Reverse",
+            "aiHandSize": 2,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Yellow 9",
+                "Yellow 5"
+            ]
+        },
+        {
+            "turnNumber": 8,
+            "topCard": "Green 5",
+            "aiHandSize": 2,
+            "cardPlayed": "Yellow 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 9",
+                "Yellow 5"
+            ]
+        },
+        {
+            "turnNumber": 9,
+            "topCard": "Yellow 8",
+            "aiHandSize": 7,
+            "cardPlayed": "Yellow 9",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 9",
+                "Blue 5",
+                "Green 8",
+                "Blue Reverse",
+                "Green 9",
+                "Red 8",
+                "None Wild"
+            ]
+        },
+        {
+            "turnNumber": 10,
+            "topCard": "Red Wild",
+            "aiHandSize": 6,
+            "cardPlayed": "Red 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 5",
+                "Green 8",
+                "Blue Reverse",
+                "Green 9",
+                "Red 8",
+                "None Wild"
+            ]
+        },
+        {
+            "turnNumber": 11,
+            "topCard": "Blue 1",
+            "aiHandSize": 11,
+            "cardPlayed": "Blue 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 5",
+                "Green 8",
+                "Blue Reverse",
+                "Green 9",
+                "None Wild",
+                "Blue 2",
+                "Yellow 4",
+                "Blue Skip",
+                "Yellow 2",
+                "Yellow Reverse",
+                "Blue DrawTwo"
+            ]
+        },
+        {
+            "turnNumber": 12,
+            "topCard": "Blue 9",
+            "aiHandSize": 14,
+            "cardPlayed": "Blue Reverse",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Blue Reverse",
+                "Green 9",
+                "None Wild",
+                "Blue 2",
+                "Yellow 4",
+                "Blue Skip",
+                "Yellow 2",
+                "Yellow Reverse",
+                "Blue DrawTwo",
+                "Green 4",
+                "Red Reverse",
+                "Yellow 6",
+                "Red Skip"
+            ]
+        },
+        {
+            "turnNumber": 13,
+            "topCard": "Blue Reverse",
+            "aiHandSize": 13,
+            "cardPlayed": "Yellow Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Green 9",
+                "Yellow Wild",
+                "Blue 2",
+                "Yellow 4",
+                "Blue Skip",
+                "Yellow 2",
+                "Yellow Reverse",
+                "Blue DrawTwo",
+                "Green 4",
+                "Red Reverse",
+                "Yellow 6",
+                "Red Skip"
+            ]
+        },
+        {
+            "turnNumber": 14,
+            "topCard": "Yellow Wild",
+            "aiHandSize": 12,
+            "cardPlayed": "Yellow 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Green 9",
+                "Blue 2",
+                "Yellow 4",
+                "Blue Skip",
+                "Yellow 2",
+                "Yellow Reverse",
+                "Blue DrawTwo",
+                "Green 4",
+                "Red Reverse",
+                "Yellow 6",
+                "Red Skip"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 14,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

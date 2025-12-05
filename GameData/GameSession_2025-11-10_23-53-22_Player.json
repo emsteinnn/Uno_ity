@@ -1,0 +1,79 @@
+{
+    "sessionId": "da1dc49e-709f-4905-8809-b1cd04cd9161",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": true,
+    "winner": "Player",
+    "timeTaken": 20.902721405029298,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 12,
+    "playerMaxCards": 0,
+    "aiMaxCards": 12,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 2,
+    "wildDrawFoursPlayed": 2,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 1,
+    "reversesPlayed": 0,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Yellow 6",
+            "aiHandSize": 7,
+            "cardPlayed": "Blue Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Wild",
+                "Yellow 5",
+                "Blue 1",
+                "Yellow Skip",
+                "Blue 5",
+                "None WildDrawFour",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Blue 4",
+            "aiHandSize": 6,
+            "cardPlayed": "Blue 1",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 5",
+                "Blue 1",
+                "Yellow Skip",
+                "Blue 5",
+                "None WildDrawFour",
+                "Blue 6"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Blue 7",
+            "aiHandSize": 5,
+            "cardPlayed": "Blue 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 5",
+                "Yellow Skip",
+                "Blue 5",
+                "None WildDrawFour",
+                "Blue 6"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 3,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

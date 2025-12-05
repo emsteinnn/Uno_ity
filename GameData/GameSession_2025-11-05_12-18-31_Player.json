@@ -1,0 +1,91 @@
+{
+    "sessionId": "93884527-50b8-4804-9b2f-98d541f36a27",
+    "playerName": "Player",
+    "playerGrade": "Unknown",
+    "playerWon": true,
+    "winner": "Player",
+    "gameDuration": 24.529296875,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 13,
+    "playerMaxCards": 0,
+    "aiMaxCards": 13,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 0,
+    "wildDrawFoursPlayed": 2,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 0,
+    "reversesPlayed": 0,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Green 5",
+            "aiHandSize": 7,
+            "cardPlayed": "Green 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue DrawTwo",
+                "Green 3",
+                "Yellow 9",
+                "Green DrawTwo",
+                "Blue 8",
+                "Green Skip",
+                "Green 2"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Yellow 3",
+            "aiHandSize": 6,
+            "cardPlayed": "Yellow 9",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue DrawTwo",
+                "Yellow 9",
+                "Green DrawTwo",
+                "Blue 8",
+                "Green Skip",
+                "Green 2"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Yellow 2",
+            "aiHandSize": 5,
+            "cardPlayed": "Green 2",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue DrawTwo",
+                "Green DrawTwo",
+                "Blue 8",
+                "Green Skip",
+                "Green 2"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Red 2",
+            "aiHandSize": 5,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue DrawTwo",
+                "Green DrawTwo",
+                "Blue 8",
+                "Green Skip",
+                "Yellow DrawTwo"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 4,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

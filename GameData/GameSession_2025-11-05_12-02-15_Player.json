@@ -1,0 +1,152 @@
+{
+    "sessionId": "210b7913-f7e2-488b-bab6-c7d1c961bc8a",
+    "playerName": "Player",
+    "playerGrade": "Unknown",
+    "playerWon": true,
+    "winner": "Player",
+    "gameDuration": 76.38072204589844,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 3,
+    "playerMaxCards": 0,
+    "aiMaxCards": 3,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 2,
+    "wildDrawFoursPlayed": 1,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 2,
+    "reversesPlayed": 3,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Blue 8",
+            "aiHandSize": 7,
+            "cardPlayed": "Green 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Red Reverse",
+                "Red 4",
+                "Blue 9",
+                "Green 7",
+                "None Wild",
+                "Yellow 8"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Green 8",
+            "aiHandSize": 6,
+            "cardPlayed": "Green 7",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red Reverse",
+                "Red 4",
+                "Blue 9",
+                "Green 7",
+                "None Wild",
+                "Yellow 8"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Green 7",
+            "aiHandSize": 5,
+            "cardPlayed": "Red Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red Reverse",
+                "Red 4",
+                "Blue 9",
+                "Red Wild",
+                "Yellow 8"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Red 8",
+            "aiHandSize": 8,
+            "cardPlayed": "Red Reverse",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red Reverse",
+                "Red 4",
+                "Blue 9",
+                "Yellow 8",
+                "Red 3",
+                "None Wild",
+                "Green 3",
+                "Yellow 9"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Red Reverse",
+            "aiHandSize": 7,
+            "cardPlayed": "Red 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 4",
+                "Blue 9",
+                "Yellow 8",
+                "Red 3",
+                "None Wild",
+                "Green 3",
+                "Yellow 9"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Red 6",
+            "aiHandSize": 6,
+            "cardPlayed": "Red 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 9",
+                "Yellow 8",
+                "Red 3",
+                "None Wild",
+                "Green 3",
+                "Yellow 9"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Red 3",
+            "aiHandSize": 5,
+            "cardPlayed": "Yellow Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 9",
+                "Yellow 8",
+                "Yellow Wild",
+                "Green 3",
+                "Yellow 9"
+            ]
+        },
+        {
+            "turnNumber": 8,
+            "topCard": "Yellow 4",
+            "aiHandSize": 4,
+            "cardPlayed": "Yellow 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 9",
+                "Yellow 8",
+                "Green 3",
+                "Yellow 9"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 8,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

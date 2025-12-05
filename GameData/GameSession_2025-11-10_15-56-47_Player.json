@@ -1,0 +1,88 @@
+{
+    "sessionId": "dc2a5a9d-0bbd-49ab-a1f9-e0747f6cd3df",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": true,
+    "winner": "Player",
+    "timeTaken": 19.38892364501953,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 10,
+    "playerMaxCards": 0,
+    "aiMaxCards": 10,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 0,
+    "wildDrawFoursPlayed": 1,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 1,
+    "reversesPlayed": 1,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Blue 6",
+            "aiHandSize": 8,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Green 5",
+                "Red 8",
+                "Green 7",
+                "Yellow 2",
+                "Red 2",
+                "Red 4",
+                "Yellow 7",
+                "Green 3"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Blue 4",
+            "aiHandSize": 8,
+            "cardPlayed": "Red 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 5",
+                "Red 8",
+                "Green 7",
+                "Yellow 2",
+                "Red 2",
+                "Red 4",
+                "Yellow 7",
+                "Green 3"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Green 8",
+            "aiHandSize": 11,
+            "cardPlayed": "Green 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 5",
+                "Red 8",
+                "Green 7",
+                "Yellow 2",
+                "Red 2",
+                "Yellow 7",
+                "Green 3",
+                "Yellow 4",
+                "Blue 2",
+                "Blue 1",
+                "Green 4"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 3,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

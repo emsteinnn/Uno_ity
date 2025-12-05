@@ -1,0 +1,185 @@
+{
+    "sessionId": "d9987b6f-b95f-45e0-aa5e-748dcf2528d3",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": true,
+    "winner": "Player",
+    "timeTaken": 46.907379150390628,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 4,
+    "playerMaxCards": 0,
+    "aiMaxCards": 4,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 2,
+    "wildDrawFoursPlayed": 0,
+    "drawTwosPlayed": 1,
+    "skipsPlayed": 1,
+    "reversesPlayed": 1,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Red 1",
+            "aiHandSize": 7,
+            "cardPlayed": "Red DrawTwo",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Reverse",
+                "Green 8",
+                "Blue 3",
+                "Blue 4",
+                "Green 5",
+                "Red DrawTwo",
+                "Blue Skip"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Red DrawTwo",
+            "aiHandSize": 7,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue Reverse",
+                "Green 8",
+                "Blue 3",
+                "Blue 4",
+                "Green 5",
+                "Blue Skip",
+                "Blue 2"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Red 2",
+            "aiHandSize": 7,
+            "cardPlayed": "Blue 2",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Reverse",
+                "Green 8",
+                "Blue 3",
+                "Blue 4",
+                "Green 5",
+                "Blue Skip",
+                "Blue 2"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Blue 5",
+            "aiHandSize": 6,
+            "cardPlayed": "Blue Reverse",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Reverse",
+                "Green 8",
+                "Blue 3",
+                "Blue 4",
+                "Green 5",
+                "Blue Skip"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Blue Reverse",
+            "aiHandSize": 5,
+            "cardPlayed": "Blue 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Blue 3",
+                "Blue 4",
+                "Green 5",
+                "Blue Skip"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Green Wild",
+            "aiHandSize": 4,
+            "cardPlayed": "Green 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 8",
+                "Blue 4",
+                "Green 5",
+                "Blue Skip"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Green 7",
+            "aiHandSize": 3,
+            "cardPlayed": "Green 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 4",
+                "Green 5",
+                "Blue Skip"
+            ]
+        },
+        {
+            "turnNumber": 8,
+            "topCard": "Yellow 5",
+            "aiHandSize": 3,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue 4",
+                "Blue Skip",
+                "Yellow 8"
+            ]
+        },
+        {
+            "turnNumber": 9,
+            "topCard": "Yellow 5",
+            "aiHandSize": 3,
+            "cardPlayed": "Yellow 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 4",
+                "Blue Skip",
+                "Yellow 8"
+            ]
+        },
+        {
+            "turnNumber": 10,
+            "topCard": "Red Wild",
+            "aiHandSize": 3,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue 4",
+                "Blue Skip",
+                "Green 1"
+            ]
+        },
+        {
+            "turnNumber": 11,
+            "topCard": "Red 9",
+            "aiHandSize": 4,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue 4",
+                "Blue Skip",
+                "Green 1",
+                "Blue 1"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 11,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

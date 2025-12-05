@@ -1,0 +1,91 @@
+{
+    "sessionId": "bfc9af9f-b576-403a-8811-bf9e775ab60a",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": true,
+    "winner": "Player",
+    "timeTaken": 22.200571060180665,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 8,
+    "playerMaxCards": 0,
+    "aiMaxCards": 8,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 3,
+    "wildDrawFoursPlayed": 0,
+    "drawTwosPlayed": 2,
+    "skipsPlayed": 0,
+    "reversesPlayed": 1,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Red Wild",
+            "aiHandSize": 11,
+            "cardPlayed": "Red 2",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 2",
+                "Red 2",
+                "None Wild",
+                "Red 7",
+                "Yellow 8",
+                "Green 9",
+                "Red DrawTwo",
+                "Green 8",
+                "Blue 1",
+                "Blue 3",
+                "Green 4"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Red 3",
+            "aiHandSize": 10,
+            "cardPlayed": "Blue Wild",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 2",
+                "Blue Wild",
+                "Red 7",
+                "Yellow 8",
+                "Green 9",
+                "Red DrawTwo",
+                "Green 8",
+                "Blue 1",
+                "Blue 3",
+                "Green 4"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Green Wild",
+            "aiHandSize": 9,
+            "cardPlayed": "Green 9",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 2",
+                "Red 7",
+                "Yellow 8",
+                "Green 9",
+                "Red DrawTwo",
+                "Green 8",
+                "Blue 1",
+                "Blue 3",
+                "Green 4"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 3,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

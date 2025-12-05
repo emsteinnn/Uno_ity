@@ -1,0 +1,221 @@
+{
+    "sessionId": "ea59c78d-ba93-4b9f-8417-d3a97b2c5906",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": false,
+    "winner": "AI",
+    "timeTaken": 58.37001037597656,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 4,
+    "aiFinalCardCount": 0,
+    "playerMaxCards": 4,
+    "aiMaxCards": 0,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 1,
+    "wildDrawFoursPlayed": 1,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 1,
+    "reversesPlayed": 2,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Blue 9",
+            "aiHandSize": 7,
+            "cardPlayed": "Yellow WildDrawFour",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 8",
+                "Yellow 4",
+                "Yellow WildDrawFour",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Yellow WildDrawFour",
+            "aiHandSize": 6,
+            "cardPlayed": "Yellow 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 8",
+                "Yellow 4",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Red Wild",
+            "aiHandSize": 6,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Yellow 4",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Red 2",
+            "aiHandSize": 7,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Yellow 4",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Yellow 7"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Red 5",
+            "aiHandSize": 8,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Yellow 4",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Yellow 7",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Red 4",
+            "aiHandSize": 8,
+            "cardPlayed": "Yellow 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Yellow 4",
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Yellow 7",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Yellow 4",
+            "aiHandSize": 7,
+            "cardPlayed": "Green 4",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green 4",
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Yellow 7",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 8,
+            "topCard": "Green 7",
+            "aiHandSize": 6,
+            "cardPlayed": "Yellow 7",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Yellow 7",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 9,
+            "topCard": "Yellow Reverse",
+            "aiHandSize": 5,
+            "cardPlayed": "Yellow 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 1",
+                "Blue Skip",
+                "Yellow 3",
+                "Blue Reverse",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 10,
+            "topCard": "Blue 3",
+            "aiHandSize": 4,
+            "cardPlayed": "Blue 1",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 1",
+                "Blue Skip",
+                "Blue Reverse",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 11,
+            "topCard": "Blue 5",
+            "aiHandSize": 3,
+            "cardPlayed": "Blue Skip",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Skip",
+                "Blue Reverse",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 12,
+            "topCard": "Blue Skip",
+            "aiHandSize": 2,
+            "cardPlayed": "Blue Reverse",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue Reverse",
+                "Blue 8"
+            ]
+        },
+        {
+            "turnNumber": 13,
+            "topCard": "Blue Reverse",
+            "aiHandSize": 1,
+            "cardPlayed": "Blue 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Blue 8"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 13,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}

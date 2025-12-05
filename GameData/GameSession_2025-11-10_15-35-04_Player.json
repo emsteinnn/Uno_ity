@@ -1,0 +1,153 @@
+{
+    "sessionId": "28508bd1-eace-4eb6-8a80-9f5950e48cd4",
+    "firstName": "Player",
+    "lastNameInitial": "",
+    "gradeLevel": "Unknown",
+    "didPlayerBeatAI": true,
+    "winner": "Player",
+    "timeTaken": 28.410900115966798,
+    "endReason": "Cards Depleted",
+    "playerFinalCardCount": 0,
+    "aiFinalCardCount": 5,
+    "playerMaxCards": 0,
+    "aiMaxCards": 5,
+    "playerCardsPlayed": 0,
+    "aiCardsPlayed": 0,
+    "playerCardsDrawn": 0,
+    "aiCardsDrawn": 0,
+    "wildCardsPlayed": 1,
+    "wildDrawFoursPlayed": 0,
+    "drawTwosPlayed": 0,
+    "skipsPlayed": 2,
+    "reversesPlayed": 0,
+    "playerCalledUno": false,
+    "playerCaughtAI": false,
+    "aiDecisions": [
+        {
+            "turnNumber": 1,
+            "topCard": "Yellow 2",
+            "aiHandSize": 8,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Green Skip",
+                "Red 8",
+                "Blue 5",
+                "Blue 3",
+                "Blue Skip",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 2,
+            "topCard": "Green Wild",
+            "aiHandSize": 8,
+            "cardPlayed": "Green Skip",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Green Skip",
+                "Red 8",
+                "Blue 5",
+                "Blue 3",
+                "Blue Skip",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 3,
+            "topCard": "Green Skip",
+            "aiHandSize": 7,
+            "cardPlayed": "Blue Skip",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 8",
+                "Blue 5",
+                "Blue 3",
+                "Blue Skip",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 4,
+            "topCard": "Blue Skip",
+            "aiHandSize": 6,
+            "cardPlayed": "Blue 5",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 8",
+                "Blue 5",
+                "Blue 3",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 5,
+            "topCard": "Blue 9",
+            "aiHandSize": 5,
+            "cardPlayed": "Blue 3",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 8",
+                "Blue 3",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 6,
+            "topCard": "Red 3",
+            "aiHandSize": 4,
+            "cardPlayed": "Red 8",
+            "reason": "AI Played Card",
+            "availableCards": [
+                "Red 8",
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip"
+            ]
+        },
+        {
+            "turnNumber": 7,
+            "topCard": "Green 8",
+            "aiHandSize": 4,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip",
+                "Red 4"
+            ]
+        },
+        {
+            "turnNumber": 8,
+            "topCard": "Green 5",
+            "aiHandSize": 5,
+            "cardPlayed": "",
+            "reason": "No Match - Drew Card",
+            "availableCards": [
+                "Blue 6",
+                "Red 9",
+                "Yellow Skip",
+                "Red 4",
+                "None Wild"
+            ]
+        }
+    ],
+    "difficultyLevel": "Unknown",
+    "playerDecisionTree": "",
+    "averagePlayerTurnTime": 0.0,
+    "averageAITurnTime": 0.0,
+    "totalTurns": 8,
+    "tutorialCompleted": false,
+    "achievementsUnlocked": []
+}
